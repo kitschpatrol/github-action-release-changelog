@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [3.0.1] - 2026-12-03
+
+### Documentation
+
+- Correct the Getting started workflow to use `github-action-release-changelog@v3` and update its `github-action-release` pin to v3.0.5.
+
+### Maintenance
+
+- Backfill the project changelog and generate new entries with `chagent` during version bumps. Use the v3 action to read the changelog for GitHub release notes.
+- Configure pnpm to install the shared `ksc`, `ksc-update`, and `mdat` contributor skills.
+- Update pnpm to 12.26.0 and refresh `chagent`, `@kitschpatrol/shared-config`, and Vitest. Remove redundant lint and TypeScript settings and obsolete pnpm install exceptions.
+- Update the pinned workflow actions for Node.js setup, fork maintenance, release publishing, repository metadata sync, and dependency-update pull requests.
+
 ## [3.0.0] - 2026-11-04
 
 ### Added
@@ -122,3 +137,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [2.0.9]: https://github.com/kitschpatrol/github-action-release-changelog/compare/v2.0.8...v2.0.9
 [2.0.10]: https://github.com/kitschpatrol/github-action-release-changelog/compare/v2.0.9...v2.0.10
 [3.0.0]: https://github.com/kitschpatrol/github-action-release-changelog/compare/v2.0.10...v3.0.0
+[3.0.1]: https://github.com/kitschpatrol/github-action-release-changelog/compare/v3.0.0...v3.0.1
