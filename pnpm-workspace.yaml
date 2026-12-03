@@ -9,6 +9,9 @@ peerDependencyRules:
   allowedVersions:
     # This plugin's peer range still stops at ESLint 9.
     eslint-plugin-jsx-a11y@6>eslint: ^10.0.0
+permissions:
+  '@kitschpatrol/shared-config':
+    skills: [ksc, ksc-update, mdat]
 publicHoistPattern:
   - '@kitschpatrol/repo-config'
   - '@kitschpatrol/typescript-config'
@@ -20,3 +23,7 @@ publicHoistPattern:
   - '*remark*'
   - '*stylelint*'
   - 'case-police'
+skills:
+  dirs:
+    - .agent/skills
+    - .claude/skills
