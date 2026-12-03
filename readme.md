@@ -67,10 +67,10 @@ jobs:
 
       - name: Release notes
         id: release-notes
-        uses: kitschpatrol/github-action-release-changelog@v2
+        uses: kitschpatrol/github-action-release-changelog@v3
 
       - name: Create release
-        uses: kitschpatrol/github-action-release@13b1829f4e449586eb63ed614e0429a684cb291c # v3.0.3
+        uses: kitschpatrol/github-action-release@8e3f2eff8eb694dabe87c452e1a8b8eddd407c47 # v3.0.5
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           tag_name: ${{ github.ref_name }}

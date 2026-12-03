@@ -1,13 +1,10 @@
 allowBuilds:
   esbuild: true
-  unrs-resolver: true
-minimumReleaseAgeExclude:
-  - '@kitschpatrol/chagent@0.4.0'
-  - mdat@3.6.6
-  - remark-mdat@3.1.2
 peerDependencyRules:
   allowedVersions:
-    # This plugin's peer range still stops at ESLint 9.
+    # Remove once the installed version declares ESLint 10 support.
+    # https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/issues/1075
+    # https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/pull/1081
     eslint-plugin-jsx-a11y@6>eslint: ^10.0.0
 permissions:
   '@kitschpatrol/shared-config':
