@@ -2,10 +2,10 @@ import { execa } from 'execa'
 import { copyFile, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
-import { fileURLToPath } from 'node:url'
 import { describe, expect, it, onTestFinished } from 'vitest'
 
-const distributionEntry = fileURLToPath(new URL('../dist/index.js', import.meta.url))
+// A plain path keeps Knip from treating the bundle as an import and parsing it
+const distributionEntry = join(import.meta.dirname, '..', 'dist', 'index.js')
 const OUTPUT_HEADER = /^changelog<</v
 
 function parseChangelogOutput(output: string): string {
