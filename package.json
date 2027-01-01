@@ -41,8 +41,8 @@
 	},
 	"devDependencies": {
 		"@actions/core": "^3.0.1",
-		"@kitschpatrol/chagent": "^0.9.0",
-		"@kitschpatrol/shared-config": "^8.15.0",
+		"@kitschpatrol/chagent": "^0.11.0",
+		"@kitschpatrol/shared-config": "^8.16.0",
 		"@types/mdast": "^4.0.4",
 		"@types/node": "~24.13.6",
 		"bumpp": "^12.3.0",
@@ -51,12 +51,12 @@
 		"mdast-util-from-markdown": "^2.1.0",
 		"mdast-util-to-string": "^4.0.0",
 		"shx": "^0.4.0",
-		"tsx": "^4.23.15",
+		"tsx": "^4.23.18",
 		"typescript": "~6.0.3",
 		"unist-util-visit": "^5.2.0",
 		"vitest": "^5.1.2"
 	},
-	"packageManager": "pnpm@12.26.0",
+	"packageManager": "pnpm@12.31.0",
 	"engines": {
 		"node": "^24.16.0 || >=26.3.0",
 		"pnpm": ">=10.0.0"
