@@ -1,5 +1,3 @@
 import { knipConfig } from '@kitschpatrol/knip-config'
 
-export default knipConfig({
-	ignore: ['dist/**'],
-})
+export default knipConfig()
