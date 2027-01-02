@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [3.0.2] - 2027-01-01
+
+### Fixed
+
+- Prevent the bundled `undici` client from throwing during initialization when `globalThis` is frozen.
+
+### Security
+
+- Bundle `undici` 6.29.2 to correct TLS handling on cross-origin redirects and proxied requests, prevent proxy credentials from leaking between agents, and avoid a crash when a socket closes early.
+
+### Maintenance
+
+- Fix Windows CI by preventing Knip from parsing the bundled action as a test import. Remove the redundant `dist/**` ignore rule.
+- Update pnpm to 12.31.0 and refresh `chagent`, `@kitschpatrol/shared-config`, and `tsx`. Migrate the ESLint 10 peer exception for `eslint-plugin-jsx-a11y` to a pnpm override.
+- Use `git merge-base --is-ancestor` to verify that release tags are on the default branch and update the release workflow’s `github-action-release-changelog` pin to v3.0.1.
+- Update the license copyright year to 2027.
+
 ## [3.0.1] - 2026-12-03
 
 ### Documentation
@@ -138,3 +155,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [2.0.10]: https://github.com/kitschpatrol/github-action-release-changelog/compare/v2.0.9...v2.0.10
 [3.0.0]: https://github.com/kitschpatrol/github-action-release-changelog/compare/v2.0.10...v3.0.0
 [3.0.1]: https://github.com/kitschpatrol/github-action-release-changelog/compare/v3.0.0...v3.0.1
+[3.0.2]: https://github.com/kitschpatrol/github-action-release-changelog/compare/v3.0.1...v3.0.2
